@@ -5,6 +5,6 @@ Repositório criado para a entrega da Atividade Nota 3. Contém as soluções em
 ## 👥 Autoras (Alunas - IFMA)
 
 * **Jhadylla Layanne Marinho de Sousa**
-  * 📧 E-mail: jhadyllasousa@acad.ifma.edu.br
+  * 📧 E-mail: jhadyllasousa@gmail.com
 * **Maria Guajajara**
   * 📧 E-mail: mariaguajajara@acad.ifma.edu.br
